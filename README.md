@@ -8,40 +8,51 @@
 <img src="https://img.shields.io/badge/Based%20in-Belgrade%2C%20Serbia-4B5563?style=flat" alt="Location"/>
 </p>
 
-I'm a CS student at the School of Computing in Belgrade and Head of IT at LogistIQ, where I lead a team of junior developers and work on the backend of an internal contract & invoice management and margin analysis platform for an international team of supply chain consultants. Open to backend / full-stack roles. More of my work is on my [portfolio](https://abdurahman-karisik.vercel.app).
+I'm **Head of IT at LogistIQ** and a computer science student at the School of Computing in Belgrade. I build backend services and web applications. Outside work, I write compilers, experiment with GPU programming and build tools for finding music.
 
-## 🔭 What I'm building
+I'm open to **backend and full-stack roles**. [Get in touch](mailto:abdurahman.karisik@gmail.com) or [explore my portfolio](https://abdurahman-karisik.vercel.app/#projects).
 
-- **[MailSentinel](https://github.com/abdurahmankrsk/MailSentinel)** *(in progress)* — phishing detection web app that scores a raw email or URL from 0–100 and explains every signal that fired, so no verdict is a black box. Java 21 / Spring Boot backend with live SPF & DMARC resolution, punycode- and homoglyph-aware lookalike domain detection, and anchor-text vs. href link analysis; embedded React/Vite UI, Postgres + Flyway, Google ID-token auth verified server-side, and a Manifest V3 extension that scans messages in place in Gmail and Outlook.
-- **[Flashle](https://github.com/abdurahmankrsk/flashle)** *(in progress · [play live](https://flashle-game.vercel.app))* — daily Wordle-style guessing game based on The CW's *The Flash*. Guess the mystery character from a 62-character roster using an attribute comparison engine (species, powers, alignment, debut season, origin Earth, affiliations) with green/yellow/red clues, alias and actor-aware autocomplete, spoiler-free shareable results, and persistent stats. React 19 + TypeScript, Vite, Tailwind CSS v4, Vitest, deployed on Vercel with CI.
-- **[AstroObservatory](https://github.com/abdurahmankrsk/Observatory-Platform)** — full-stack 3D astronomical visualization platform. Next.js/React/Three.js frontend with a GLSL procedural rendering engine for celestial objects, FastAPI backend pulling live NASA data, real-time pipelines, and client-side caching.
-- **[Saturn's Subtitle Tweaks (SST)](https://github.com/abdurahmankrsk/Saturn-s-Subtitle-Tweaks)** — Jellyfin plugin (C#/.NET 9) for in-player subtitle search, multi-language translation, and hash-matched results, with on-the-fly offset/sync. Published to the Jellyfin plugin catalog under MIT license, with a zero-credential security model.
-- **[xv6 Kernel Extensions](https://github.com/abdurahmankrsk/XV6-modifications)** — added native threading (`clone`, `join`) and user-level mutexes to the MIT xv6 kernel, a process snapshot system for memory-state tracking and page diffing, and custom syscalls for filesystem diagnostics and terminal cursor control.
-- **[Astronomical Observatory Management System](https://github.com/abdurahmankrsk/Astronomical-Observatory-Management-System)** — Java Swing + MySQL/JDBC desktop app; 19-table schema tracking researchers, experiments, celestial objects, sessions, and equipment.
-- **LogistIQ backend** *(private — employer project)* — RBAC, an AI Copilot with parse-once document ingestion, virus-scanned uploads, and reproducible Python builds via pip-tools/uv.
+## Professional & client work
 
-## 🧰 Stack
+At **LogistIQ**, I lead a team of junior developers and work on the backend of a platform that supply chain consultants use to manage contracts, invoices and margins. My work includes role-based access, document ingestion and file scanning.
 
-<p align="left">
-<img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" alt="C#"/>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white" alt=".NET"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL"/>
-</p>
-<p align="left">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white" alt="Three.js"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
-</p>
+| Client project | My contribution |
+| --- | --- |
+| **Skoda NP** | Co-developed a bilingual sales platform for a dealership in Novi Pazar. I worked on inventory management, vehicle comparisons and quote requests using Next.js and Supabase. |
+| **[Assistant Group](https://assistant-group-site.vercel.app/)** | Built a multilingual B2B catalog in Next.js and PostgreSQL. Buyers specify packaging and quantities, then the sales team tracks each request by reference number. |
+| **DealFinder** | Built a Python service that monitors two marketplaces, converts prices to a common currency and filters duplicate listings in SQLite. It queues Telegram alerts when delivery is rate-limited. |
+
+## Featured projects
+
+- **[MailSentinel](https://github.com/abdurahmankrsk/MailSentinel)** · Java, Spring Boot, React<br>
+  An email and URL scanner that explains each phishing risk it flags. A browser extension brings the checks into Gmail and Outlook.
+- **MrVectorbeat** · Python, NumPy, Streamlit<br>
+  A music search engine for 15,405 songs. On 222 evaluation queries, BM25 achieved a mean reciprocal rank of **0.934**, compared with **0.679** for TF-IDF.
+- **Operation Saturn** · C#, WPF, SQLite<br>
+  An offline league tracker for Rainbow Six Siege. It reads scoreboards from screenshots with Tesseract OCR and lets players review the result before updating the standings.
+- **[AstroObservatory](https://github.com/abdurahmankrsk/Observatory-Platform)** · Three.js, GLSL, FastAPI<br>
+  An interactive 3D observatory that combines NASA data with procedurally rendered planetary surfaces and atmospheres.
+
+## Systems & engineering
+
+| Project | Engineering work |
+| --- | --- |
+| [xv6 kernel extensions](https://github.com/abdurahmankrsk/XV6-modifications) | Added native threads, user-space mutexes and process snapshots for tracking memory changes in MIT's teaching kernel. |
+| [Adventure DSL](https://github.com/abdurahmankrsk/adv-lang) | Co-developed a language for interactive fiction with Boris Mirković. The same program runs in a terminal or compiles to a standalone HTML game. |
+| CUDA GPU Simulation | Benchmarked four CUDA implementations on a 2,048 × 2,048 grid. Median iteration time fell from 23.05 ms to 14.54 ms on a GTX 1660 SUPER, a **1.59× speedup**. |
+| Saturn Notes | Built a Java desktop app that stores notes and images in a single encrypted file. Its 94 automated tests cover storage, encryption, attachments and temporary notes. |
+
+## Other projects
+
+- **[Saturn's Subtitle Tweaks](https://github.com/abdurahmankrsk/Saturn-s-Subtitle-Tweaks)** · A Jellyfin plugin for searching, translating and syncing subtitles during playback.
+- **[Flashle](https://github.com/abdurahmankrsk/Flashle)** · A daily character guessing game built with React and TypeScript. [Play it here](https://flashle-game.vercel.app/).
+- **[Millennium Dawn](https://github.com/MillenniumDawn/Millennium-Dawn)** · Contributed scripted game systems to an international Hearts of Iron IV modding team.
+
+## Stack
+
+- **Languages** · Java, Python, C#, C, TypeScript, JavaScript, SQL
+- **Web & data** · Spring Boot, FastAPI, React, Next.js, PostgreSQL, SQLite, Prisma
+- **Systems & desktop** · Linux, CUDA, .NET, WPF, Java Swing
 
 ## 📊 GitHub stats
 
@@ -55,11 +66,3 @@ I'm a CS student at the School of Computing in Belgrade and Head of IT at Logist
 <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" height="165" alt="Top languages by commit"/>
 <img src="profile-summary-card-output/github_dark/4-productive-time.svg" height="165" alt="Productive time"/>
 </p>
-
-## 🧩 Problem solving
-
-Practicing algorithms and data structures on [LeetCode](https://leetcode.com/u/abdurahmankrsk/).
-
-## 🌱 Also
-
-Security-minded — CTF challenges and self-built vulnerability labs. Contributor to [Millennium Dawn](https://github.com/MillenniumDawn/Millennium-Dawn), a large community-run HOI4 mod (scripted game systems and features across a big existing codebase, international team).
