@@ -19,7 +19,7 @@ At **LogistIQ**, I lead a team of junior developers and work on the backend of a
 | Client project | My contribution |
 | --- | --- |
 | **Skoda NP** | Co-developed a bilingual sales platform for a dealership in Novi Pazar. I worked on inventory management, vehicle comparisons and quote requests using Next.js and Supabase. |
-| **[Assistant Group](https://assistant-group-site.vercel.app/)** | Built a multilingual B2B catalog in Next.js and PostgreSQL. Buyers specify packaging and quantities, then the sales team tracks each request by reference number. |
+| **Assistant Group** | Built a multilingual B2B catalog in Next.js and PostgreSQL. Buyers specify packaging and quantities, then the sales team tracks each request by reference number. |
 | **DealFinder** | Built a Python service that monitors two marketplaces, converts prices to a common currency and filters duplicate listings in SQLite. It queues Telegram alerts when delivery is rate-limited. |
 
 ## Featured projects
