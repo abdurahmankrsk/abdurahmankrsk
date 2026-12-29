@@ -37,7 +37,7 @@ At **LogistIQ**, I lead a team of junior developers and work on the backend of a
 
 | Project | Engineering work |
 | --- | --- |
-| [xv6 kernel extensions](https://github.com/abdurahmankrsk/XV6-modifications) | Added native threads, user-space mutexes and process snapshots for tracking memory changes in MIT's teaching kernel. |
+| [xv6 kernel extensions](https://github.com/abdurahmankrsk/XV6-modifications) | Added native threads, user-space mutex and process snapshots for tracking memory changes in MIT's teaching kernel. |
 | [Adventure DSL](https://github.com/abdurahmankrsk/adv-lang) | Co-developed a language for interactive fiction with Boris Mirković. The same program runs in a terminal or compiles to a standalone HTML game. |
 | CUDA GPU Simulation | Benchmarked four CUDA implementations on a 2,048 × 2,048 grid. Median iteration time fell from 23.05 ms to 14.54 ms on a GTX 1660 SUPER, a **1.59× speedup**. |
 | Saturn Notes | Built a Java desktop app that stores notes and images in a single encrypted file. Its 94 automated tests cover storage, encryption, attachments and temporary notes. |
